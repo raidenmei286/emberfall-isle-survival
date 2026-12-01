@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Emberfall Isle — A wilderness survival</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world" aria-label="Emberfall Isle 3D game"></canvas>
+<div id="vignette"></div><div id="damage"></div>
+<div id="hud">
+  <header class="brand"><span class="emblem">✦</span><div>EMBERFALL <b>ISLE</b><small>A WILDERNESS SURVIVAL</small></div></header>
+  <section class="vitals"><div class="stat"><span>♥ &nbsp;HEALTH</span><b id="healthNumber">100</b><div class="track"><i id="healthBar"></i></div></div><div class="stat hunger"><span>◈ &nbsp;NOURISHMENT</span><b id="hungerNumber">100</b><div class="track"><i id="hungerBar"></i></div></div><p id="weather">PINE COAST <span>•</span> 18°C &nbsp; / &nbsp; CLEAR</p></section>
+  <aside class="time"><div id="day">DAY 01</div><strong id="clock">12:00</strong><span id="period">AFTERNOON</span><hr><label id="camera">CAMERA: TPS</label><small>V / C TO SWITCH</small></aside>
+  <aside class="quest"><small>THE CASTAWAY'S JOURNAL</small><h3>A spark of hope</h3><p id="objective">Gather timber and stone.<br>Build a fire before nightfall.</p><div id="fireStatus">◇ &nbsp; FIND YOUR FOOTING</div></aside>
+  <div id="notice" role="status"></div><div id="crosshair">+</div>
+  <section id="context"><span id="prompt">E — Gather Wood</span><small id="subprompt">The island provides. Take only what you need.</small></section>
+  <section class="inventory"><button data-eat="wood"><span>🪵</span><small>WOOD</small><b id="woodCount">0</b><kbd>1</kbd></button><button data-eat="stone"><span>🪨</span><small>STONE</small><b id="stoneCount">0</b><kbd>2</kbd></button><button data-eat="berry"><span>🫐</span><small>BERRIES</small><b id="berryCount">0</b><kbd>F</kbd></button><button data-eat="meat"><span>🍖</span><small>MEAT</small><b id="meatCount">0</b><kbd>F</kbd></button><button id="fireButton"><span>🔥</span><small>CAMPFIRE</small><b>6 W · 4 S</b><kbd>B</kbd></button><button id="wallButton"><span>🛖</span><small>SHELTER</small><b>8 WOOD</b><kbd>R</kbd></button></section>
+  <footer><span>W A S D &nbsp; MOVE</span><span>SHIFT &nbsp; RUN</span><span>SPACE &nbsp; JUMP</span><span>E / CLICK &nbsp; GATHER / STRIKE</span><span>F &nbsp; EAT</span><span>B &nbsp; CRAFT</span><span>ESC &nbsp; RELEASE MOUSE</span></footer>
+</div>
+<section id="craft" class="panel hidden"><small>MAKE A PLACE TO BELONG</small><h2>Wilderness crafting</h2><p>Structures are placed on the ground in front of you.</p><button id="craftFire">🔥 &nbsp; Campfire <span>6 wood + 4 stone</span></button><button id="craftWall">🛖 &nbsp; Timber shelter <span>8 wood</span></button><button id="closeCraft">Return to the island &nbsp; [B]</button></section>
+<section id="start" class="overlay"><div class="startContent"><small>AN ORIGINAL WILDERNESS SURVIVAL</small><h1>EMBERFALL<br><em>ISLE</em></h1><div class="divider">◆</div><p>The sea took everything.<br>The island offers a second beginning.</p><button id="play">BEGIN YOUR STORY <span>→</span></button><p class="startHelp">WASD to explore · E to gather · B to craft · F to eat<br>V switches first / third person · Click for mouse look<br>Keep your fire close. The forest wakes at dusk.</p></div><div class="startFoot">PROCEDURAL WORLD &nbsp; / &nbsp; NO TWO NIGHTS FEEL THE SAME</div></section>
+<section id="gameover" class="overlay hidden"><div class="startContent"><small>THE WILDERNESS REMEMBERS</small><h1>THE LAST<br><em>EMBER</em></h1><p id="survived"></p><button id="restart">WASH ASHORE AGAIN →</button></div></section>
+<div id="fatal" class="hidden"></div>
+<script type="module" src="src/main.js"></script>
+</body></html>
